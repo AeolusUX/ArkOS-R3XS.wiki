@@ -1,5 +1,4 @@
-Welcome to the ArkOS-R3XS wiki!
-
+# Welcome to the ArkOS-R3XS wiki!
 ![](https://raw.githubusercontent.com/AeolusUX/ArkOS-R3XS/main/logo.bmp)
 ## Download Links
 ***
