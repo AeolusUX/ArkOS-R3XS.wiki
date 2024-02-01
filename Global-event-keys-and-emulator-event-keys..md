@@ -11,7 +11,7 @@
 * Power (Short Press) = Put device to sleep
 
 
-**Retroarch Hotkey: FN Button**
+### Retroarch Hotkey: FN Button
 
 * FN = Fast Forward
 * FN and X or L1+R1+Start+FN = In-game Menu
@@ -22,7 +22,7 @@
 * FN and Start = Exit Game/Retroarch (go back to Emulationstation)
 
 
-**Mupen64Plus Based Standalone Emulators**
+### **Mupen64Plus Based Standalone Emulators**
 
 * FN = Fast Forward
 * FN and Start = Exit Game (go back to Emulationstation)
@@ -31,7 +31,7 @@
 * FN and R1 = Save state or current game
 * FN and L1 = Load state of current game
 
-**Amiberry**
+### **Amiberry**
 
 * Select + X: Amiberry Menu
 * Select + Start: Exit Amiberry.
@@ -44,7 +44,7 @@ Set Port 1 to Mouse and leave Default as default
 Then hit left and scroll up to configuration.
 Hit right and scroll down to the Save button and hit the A button. This will save this configuration as the default configuration for that particular game when it's loaded.
 
-**Daphne (Hypseus)**
+### **Daphne (Hypseus)**
 
 * Select: Coin
 * Start: Start game
@@ -54,7 +54,7 @@ Hit right and scroll down to the Save button and hit the A button. This will sav
 * R1: Pause
 * Select+Start: Exit Daphne
 
-**American Laser Games (Hypseus-singe)**
+### **American Laser Games (Hypseus-singe)**
 
 Select: Coin
 * Start: Start game
@@ -64,7 +64,7 @@ Select: Coin
 * R2: Pause
 * FN and Start: Exit American Laser Games
 
-**For Drastic (NDS emulator)**
+### **For Drastic (NDS emulator)**
 
 * R2: Screen swap between upper and lower DS screens
 * L2: Swap between dual screen and single screen view
@@ -73,26 +73,26 @@ Select: Coin
 * L3/FN: Drastic menu
 * FN and Start = Exit Drastic
 
-**For OpenBOR**
+### **For OpenBOR**
 
 To exit the emulator, hit the Start button then select exit in the menu for most paks or hit FN+Start.
 
-**For Pico-8**
+### **For Pico-8**
 
 To exit the system, hit the Start button then Option then select Shutdown or hit FN+Start.
 
-**For PPSSPP (PSP emulator)**
+### **For PPSSPP (PSP emulator)**
 
 * R3: PPSSPP Menu
 * L3: Load state
 * L2: Save state
 * To exit the emulator, do so through the PPSSPP menu or hit FN+Start.
 
-**For Solarus**
+### **For Solarus**
 
 To exit the system, hit the FN and Start button.
 
-**For TI-99 standalone emulator**
+### **For TI-99 standalone emulator**
 
 * A: Fire
 * B: Key 1
@@ -108,7 +108,7 @@ To exit the system, hit the FN and Start button.
 * Select: Key P (Usually Pause)
 * FN + Start: Exit emulator
 
-**For File Manager**
+### **For File Manager**
 
 * D-pad: Move
 * L: Page up
@@ -121,7 +121,7 @@ To exit the system, hit the FN and Start button.
 * SELECT: Select highlighted item. Selected items are displayed in red.
 * START: Open highlighted directory in destination panel. If a file is highlighted, open current directory in destination panel.
 
-**For Mednafen based emulators**
+### **For Mednafen based emulators**
 
 * Select + A: Pause emulation
 * Select + B: Reset emulation
