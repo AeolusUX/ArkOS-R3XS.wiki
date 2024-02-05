@@ -71,7 +71,7 @@ Select: Coin
 * Right Joystick: Move the stylus
 * R3: Stylus tap
 * L3/FN: Drastic menu
-* FN and Start = Exit Drastic
+* FN: Swap Screen
 
 ### **For OpenBOR**
 
