@@ -1,5 +1,7 @@
 
 # Global event keys and emulator event keys.
+###
+_Any systems listed below that have a standalone emulator will most likely not have controls that can be reconfigured._
 
 ### Global Hotkey: FN Key
 
