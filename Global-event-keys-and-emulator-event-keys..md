@@ -12,6 +12,10 @@ _Any systems listed below that have a standalone emulator will most likely not h
 * FN and Power = Safely shutdown device
 * Power (Short Press) = Put device to sleep
 
+### Misc Hotkeys
+
+* Volume Down while booting will show you verbose boot.
+
 
 ### Retroarch Hotkey: FN Button
 
